@@ -24,9 +24,9 @@ export function Hero() {
           </div>
           <div className="hero-trust">
             <div className="trust-avatars" aria-hidden="true">
-              <span className="avatar" style={{ ["--av" as string]: "#dbece8" }}>♥</span>
+              <span className="avatar" style={{ ["--av" as string]: "#f0d9dd" }}>♥</span>
               <span className="avatar" style={{ ["--av" as string]: "#f2e6df" }}>✦</span>
-              <span className="avatar" style={{ ["--av" as string]: "#e8efe6" }}>+</span>
+              <span className="avatar" style={{ ["--av" as string]: "#f7e7ea" }}>+</span>
             </div>
             <p className="trust-text">Feitas com carinho para <strong>profissionais da saúde</strong> · Toucas a partir de R$ 27,00 · Enviamos para todo o Brasil</p>
           </div>
@@ -41,16 +41,16 @@ export function Hero() {
             <div className="hero-illustration" aria-hidden="true">
               <svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" className="cap-illust">
                 <defs>
-                  <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#6f9f93" fillOpacity="0.35" /></pattern>
-                  <pattern id="leaves" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 6c4 2 6 6 0 12-6-6-4-10 0-12Z" fill="#8fb3a2" fillOpacity="0.28" /></pattern>
+                  <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.8" fill="#a85f6c" fillOpacity="0.35" /></pattern>
+                  <pattern id="leaves" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 6c4 2 6 6 0 12-6-6-4-10 0-12Z" fill="#c98b9b" fillOpacity="0.28" /></pattern>
                 </defs>
                 <circle cx="210" cy="210" r="170" fill="#f6f1ec" />
                 <circle cx="210" cy="210" r="170" fill="none" stroke="#e6ddd6" strokeWidth="1.5" />
                 <g transform="translate(70,175) rotate(-8)">
                   <path d="M20 70 C20 20 60 5 120 5 C180 5 220 25 220 70 L220 92 C220 102 210 110 198 110 L42 110 C30 110 20 102 20 92 Z" fill="url(#leaves)" />
-                  <path d="M20 70 C20 20 60 5 120 5 C180 5 220 25 220 70 L220 92 C220 102 210 110 198 110 L42 110 C30 110 20 102 20 92 Z" fill="#c9ddd6" fillOpacity="0.55" stroke="#6f9f93" strokeWidth="2" />
-                  <path d="M20 78 L220 78" stroke="#6f9f93" strokeWidth="2" />
-                  <path d="M55 110 C70 132 100 142 120 142 C140 142 170 132 185 110" fill="none" stroke="#6f9f93" strokeWidth="2" strokeLinecap="round" />
+                  <path d="M20 70 C20 20 60 5 120 5 C180 5 220 25 220 70 L220 92 C220 102 210 110 198 110 L42 110 C30 110 20 102 20 92 Z" fill="#f0d9dd" fillOpacity="0.55" stroke="#a85f6c" strokeWidth="2" />
+                  <path d="M20 78 L220 78" stroke="#a85f6c" strokeWidth="2" />
+                  <path d="M55 110 C70 132 100 142 120 142 C140 142 170 132 185 110" fill="none" stroke="#a85f6c" strokeWidth="2" strokeLinecap="round" />
                 </g>
                 <g transform="translate(120,120) rotate(6)">
                   <path d="M20 70 C20 20 60 5 120 5 C180 5 220 25 220 70 L220 92 C220 102 210 110 198 110 L42 110 C30 110 20 102 20 92 Z" fill="url(#dots)" />

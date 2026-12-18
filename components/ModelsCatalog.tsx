@@ -15,7 +15,7 @@ import { waLink } from "./site-data";
 
 function CapIllustration({ tone }: { tone: Product["tone"] }) {
   const fills: Record<Product["tone"], { bg: string; stroke: string; accent: string }> = {
-    sage: { bg: "#d7e8e3", stroke: "#6f9f93", accent: "#6f9f93" },
+    sage: { bg: "#f0d9dd", stroke: "#a85f6c", accent: "#a85f6c" },
     rose: { bg: "#f4e6e2", stroke: "#c98b7b", accent: "#c98b7b" },
     lilac: { bg: "#e8e3f0", stroke: "#8f82ad", accent: "#8f82ad" },
     sand: { bg: "#efe9df", stroke: "#a89b7a", accent: "#a89b7a" },
