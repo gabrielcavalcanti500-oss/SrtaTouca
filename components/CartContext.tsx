@@ -45,10 +45,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
           (item): item is CartItem =>
             Boolean(
               item &&
-                typeof item === "object" &&
-                "product" in item &&
-                "quantity" in item &&
-                typeof (item as CartItem).quantity === "number",
+              typeof item === "object" &&
+              "product" in item &&
+              "quantity" in item &&
+              typeof (item as CartItem).quantity === "number",
             ),
         )
         .map((item) => {
